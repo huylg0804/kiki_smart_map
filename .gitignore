@@ -23,6 +23,11 @@ __pycache__/
 .venv/
 venv/
 
+# Local AI Agent Rules (do not commit)
+AGENTS.md
+GEMINI.md
+.agents/
+
 # Editor & OS
 .vscode/
 .idea/
